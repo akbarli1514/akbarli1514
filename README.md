@@ -8,4 +8,18 @@ I did a data analysis internship at Accenture in Riga. I studied economics at Ri
 
 At work I use SQL, Excel/VBA, Power BI and MicroStrategy. For research I also use R and Python.
 
+## Projects
+
+- [gsib-cet1-capital-analysis](https://github.com/akbarli1514/gsib-cet1-capital-analysis): empirical panel of US, EU and UK G-SIB CET1 ratios from SEC EDGAR 10-K XBRL filings and EBA Transparency Exercise data, decomposing annual changes into capital and RWA contributions.
+- [credit-risk-pd-model](https://github.com/akbarli1514/credit-risk-pd-model): behavioral probability-of-default logistic scorecard with WoE/IV binning and a gradient-boosting challenger on 30,000 credit card accounts, including validation and stability checks.
+
 [LinkedIn](https://www.linkedin.com/in/akbarli/) · ism.metin2@gmail.com
+
+
+
+
+
+
+
+
+
